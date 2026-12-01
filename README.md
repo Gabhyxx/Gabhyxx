@@ -8,7 +8,7 @@ My name is Gabriel, also known as Gabhyxx, and i'm [Straight Edge](https://en.wi
 ## 🛠 Skills
 ### **For Videogames**
 #### Technologies & Tools
-[![My Skills](https://skillicons.dev/icons?i=cs,,unity,godot,unreal,visualstudio,blender)]()
+[![My Skills](https://skillicons.dev/icons?i=unity,godot,cs,unreal,visualstudio,blender)]()
 
 
 
